@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "name": "Tri par prix unitaire",
+  "version": "1.2",
+  "description": "Trie automatiquement les produits par prix unitaire sur les pages Sonepar.",
+
+  "icons": {
+    "128": "icons/icon.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*/catalog/*"],
+      "js": ["content.js"]
+    }
+  ],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tri-prix-unitaire@sonepar-addon",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "optional": []
+      }
+    }
+  }
+}
